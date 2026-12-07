@@ -1,7 +1,33 @@
-# KiCad-generated files and directories.
+# ---- KiCad: tracked (do NOT ignore) ----
+# *.kicad_pro  *.kicad_sch  *.kicad_pcb  sym-lib-table  fp-lib-table
+# lib/*.kicad_sym  lib/*.pretty/  lib/*.3dshapes/
+
+# ---- KiCad: generated / per-user / temporary ----
 .history/
 *-backups/
 _autosave-*
+\#auto_saved_files\#
 fp-info-cache
 ~*.lck
+*.lck
 *.kicad_prl
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.sch-bak
+*-save.pro
+*-save.kicad_pcb
+*.tmp
+
+# ---- KiCad: ERC/DRC reports and local output dirs ----
+*-erc.rpt
+*-drc.rpt
+*.rpt
+
+# ---- OS / editor ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
