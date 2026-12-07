@@ -2,9 +2,239 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 8512f23e-ca6e-410c-8abd-df0151e1b3ed)
+	(uuid "8512f23e-ca6e-410c-8abd-df0151e1b3ed")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 17.78 30.48)
+		(size 82.55 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "165fbb91-2782-43c4-99db-cc89de248aab")
+		(property "Sheetname" "Passive Path"
+			(at 17.78 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "./sheets/passive.kicad_sch"
+			(at 17.78 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ListeningPlant"
+				(path "/8512f23e-ca6e-410c-8abd-df0151e1b3ed"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 107.95 30.48)
+		(size 97.79 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4182aa6b-396d-4427-9b53-7018c5c9984d")
+		(property "Sheetname" "EIS Path"
+			(at 107.95 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "./sheets/eis.kicad_sch"
+			(at 107.95 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ListeningPlant"
+				(path "/8512f23e-ca6e-410c-8abd-df0151e1b3ed"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 16.51 109.22)
+		(size 83.82 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "908bca62-17b4-432d-b4b9-5d52665e7e93")
+		(property "Sheetname" "Pi interface"
+			(at 16.51 108.5084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "./sheets/pi_interface.kicad_sch"
+			(at 16.51 136.4746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ListeningPlant"
+				(path "/8512f23e-ca6e-410c-8abd-df0151e1b3ed"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 107.95 71.12)
+		(size 97.79 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9af0ffb6-e6cd-4ec5-98eb-d84dfc63a96f")
+		(property "Sheetname" "Power Isolation"
+			(at 107.95 70.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "./sheets/power_iso.kicad_sch"
+			(at 107.95 103.4546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ListeningPlant"
+				(path "/8512f23e-ca6e-410c-8abd-df0151e1b3ed"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 72.39)
+		(size 82.55 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b209ac20-edc0-4c6e-8b05-1891da649e50")
+		(property "Sheetname" "Switch Interface"
+			(at 17.78 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "./sheets/switching.kicad_sch"
+			(at 17.78 103.4546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ListeningPlant"
+				(path "/8512f23e-ca6e-410c-8abd-df0151e1b3ed"
+					(page "4")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
