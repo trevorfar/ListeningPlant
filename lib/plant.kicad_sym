@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-8"
+		(property "Footprint" "plant:SOT-23-8_ADI_RJ-8"
 			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
